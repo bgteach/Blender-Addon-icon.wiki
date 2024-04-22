@@ -1,4 +1,4 @@
-Hello everyone, my name is Leon Lee and I come from China (bgetach. com). Many Adobe icons may not look very professional, perhaps because developers do not have the cooperation of art or designers. Therefore, I have beautified some preview images of plugins and ICONs myself, hoping to also help other developers:
+Hello everyone, my name is Leon Lee and I come from China (bgetach. com). Many Addon icons may not look very professional, perhaps because developers do not have the cooperation of art or designers. Therefore, I have beautified some preview images of plugins and ICONs myself, hoping to also help other developers:
 
 1. Free design: Logo, icon
 2. No signature required: Leon Lee (Taoge)
